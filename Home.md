@@ -6,11 +6,14 @@
 # 공부 키워드
 이번 주차에서 다룰 공부 키워드는 아래와 같습니다.
 
-* 그래프(vertex, edge, node, arc)
-* BFS
-* DFS
+* 그래프 종류 / 표현방식
+* BFS / DFS
 * 위상정렬
+* B-Tree
+* 트라이(Trie)
+* 다익스트라, 플로이드 와샬
+* 최소신장트리
 
 # 목차
 이 위키에는 다음 페이지가 포함됩니다:
-* [Home](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki/Home) - 현재 페이지
+* [Home](https://github.com/KraftonJungle4th/Classroom4_Week02_Team7_StudyNotes/wiki/Home) - 현재 페이지
