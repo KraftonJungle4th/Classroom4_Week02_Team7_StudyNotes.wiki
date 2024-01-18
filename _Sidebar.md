@@ -1,1 +1,1 @@
-* [Home](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki)
+* [Home](https://github.com/KraftonJungle4th/Classroom4_Week02_Team7_StudyNotes/wiki)
