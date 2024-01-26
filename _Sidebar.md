@@ -1,1 +1,2 @@
 * [Home](https://github.com/KraftonJungle4th/Classroom4_Week02_Team7_StudyNotes/wiki)
+* [트라이(Trie)](https://github.com/KraftonJungle4th/Classroom4_Week02_Team7_StudyNotes/wiki/%ED%8A%B8%EB%9D%BC%EC%9D%B4(Trie))
